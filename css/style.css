@@ -1,10 +1,18 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
 body {
     font-family: Arial, Helvetica, sans-serif;
-    color: 
-    background-color beige;
+    font-size: 18px;
+    line-height: 1.5;
+    color: var(--encre);
+    background-color:var(--fond);
 }
- h1 {
- color: #10013b;
+ h1, h2 {
+ color: var(--monbleu);
  }
 nav li {
     display: inline-block;
@@ -25,9 +33,10 @@ button:hover{
 }
 
 :root {
-    --monbleu : #19017b;
-
-    --fondetexte: #c1c0c0;
+    --monbleu : #1B7EBE;
+    --bleu-fonce: #135B8B;
+    --encre: #16233A;
+    --fondetexte: #F4F8FC;
 
 
     
@@ -40,14 +49,14 @@ color: antiquewhite;
 }
 
 header {
-    background-color: rgb(205, 244, 244);
+    background-color: #16233A;
     padding: 20px;
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
 nav a {
-    color: #170056;
+    color: #ffffff;
     text-decoration: none;
 }
 .Projet {  
@@ -78,14 +87,14 @@ img {
     border-radius: 50%;
 }
 
-.Projet p {
+.projet p {
     width: 500px;
   
 }
 
 nav ul{
     display: flex;
-    gap: 40px;
+    gap: 24px;
 }
 
 .presentation {

@@ -134,7 +134,7 @@ main {
 }
 
 button {
-  align-self: flex-end;
+  align-items: center;
   background-color: var(--bleu);
   color: #FFFFFF;
   border: none;
